@@ -106,4 +106,5 @@ registrationForm.addEventListener("submit", function (event) {
         alert("Registration successful!");
         registrationForm.requestFullscreen();
     }
+    
 })
